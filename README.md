@@ -192,46 +192,6 @@ A modern form platform with conditional logic, custom branding, embeddable forms
 
 <div align="center">
 
-## `the build timeline`
-
-</div>
-
-```text
-                 IDEA
-                  │
-                  ▼
-          ┌───────────────┐
-          │   DESIGN      │
-          │ UI / UX / UX  │
-          └───────┬───────┘
-                  │
-                  ▼
-          ┌───────────────┐
-          │    BUILD      │
-          │ Full Stack    │
-          │ AI / CV       │
-          └───────┬───────┘
-                  │
-                  ▼
-          ┌───────────────┐
-          │   CONNECT     │
-          │ APIs / Cloud  │
-          │ Data / Models │
-          └───────┬───────┘
-                  │
-                  ▼
-          ┌───────────────┐
-          │   POLISH      │
-          │ Motion / UX   │
-          │ Performance  │
-          └───────┬───────┘
-                  │
-                  ▼
-               SHIP 🚀
-```
-
-<br>
-
 <!-- ======================= CONTRIBUTION SNAKE ======================= -->
 
 <div align="center">
